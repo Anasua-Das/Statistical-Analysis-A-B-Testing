@@ -1,5 +1,3 @@
-# Statistical-Analysis-A-B-Testing
-An end-to-end A/B testing and customer segmentation project using Python, SciPy, and K-Means clustering to evaluate conversion metrics and user groups.
 # 📊 Statistical Analysis: A/B Testing & Customer Segmentation (Python)
 
 An end-to-end data analytics project applying statistical hypothesis testing to validate A/B test results and performing customer segmentation using clustering techniques[cite: 23].
