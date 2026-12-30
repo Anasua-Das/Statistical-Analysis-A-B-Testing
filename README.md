@@ -13,7 +13,7 @@ An end-to-end data analytics project applying statistical hypothesis testing to 
   * Computed **95% Confidence Intervals** using standard error and z-scores for proportions[cite: 23].
 * **Phase 3: Customer Segmentation & Clustering** – 
   * Implemented feature scaling using `StandardScaler`[cite: 23].
-  * Applied **K-Means Clustering** (`n_clusters=3`) to segment users based on their activity and conversion status[cite: 23].
+  * Applied **K-Means Clustering** (n_clusters=3) to segment users based on their activity and conversion status[cite: 23].
   * Visualized customer segments using distribution bar plots and scatter plots[cite: 23].
 
 ---
